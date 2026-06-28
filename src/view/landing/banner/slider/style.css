@@ -1,0 +1,36 @@
+.slick-slider button {
+  display: none !important;
+}
+
+.banner .slick-track {
+  display: flex;
+  align-items: center;
+}
+
+.banner .slick-slide {
+  transform: scale(0.8);
+  transition: all 0.4s ease-in-out;
+  padding: 40px 0;
+  z-index: -1;
+}
+
+.banner .slick-slide img {
+  max-width: 100%;
+  transition: all 0.4s ease-in-out;
+  cursor: pointer;
+}
+
+.banner .slick-center {
+  transform: scale(1.1);
+  opacity: 1;
+}
+
+.banner .slick-slider {
+  height: 100%;
+  display: flex;
+}
+
+.banner .slick-list {
+  width: 100%;
+  display: flex;
+}
